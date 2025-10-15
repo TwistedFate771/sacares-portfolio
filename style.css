@@ -1,0 +1,297 @@
+body {
+    margin: 0;
+    background-image: url("bg.jpg");
+    background-size: cover;          
+    background-repeat: no-repeat;   
+    background-attachment: fixed;   
+    background-position: center;    
+    font-family: Arial, sans-serif;  
+}
+
+
+main {
+    margin-left: 20px;
+    margin-right: 20px;
+}
+
+h1 {
+    text-align: center;
+    color: white;
+}
+
+h2 {
+    color: rgb(18, 18, 255);
+}
+
+/* Navigation Bar */
+.navbar ul {
+    list-style-type: none;
+    background-color: rgb(0, 61, 0);
+    padding: 0;
+    margin: 0;
+    overflow: hidden;
+}
+
+.navbar a {
+    color: white;
+    text-decoration: none;
+    padding: 15px;
+    display: block;
+    text-align: center;
+    transition: all 0.3s;
+}
+
+.navbar a:hover {
+    background-color: rgb(51, 51, 51);
+    color: rgb(255, 200, 0);
+}
+
+.navbar li {
+    float: left;
+}
+
+/* Contact */
+.navbar2 li, .navbar2 a, h3 {
+    font-weight: normal;
+    color: white;
+}
+
+.navbar2 h3 {
+    color: rgb(108, 108, 255);
+    font-size: 25px;
+}
+
+.contact h2, .skill h2 {
+    font-size: 30px;
+}
+
+/* Education */
+.educ li {
+    color: white;
+    font-size: 25px;
+}
+
+.educ h2 {
+    font-size: 25px;
+    color: rgb(18, 18, 255);
+}
+
+.educ h3 {
+    font-size: 25px;
+}
+
+/* Hero Section */
+.hero {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin: 50px 20px;
+}
+
+.hero-text {
+    width: 40%;
+}
+
+.hero-text h1 {
+    width: 75%;
+    margin-left: 120px;
+    font-size: 50px;
+}
+
+.hero-text h2 {
+    width: 80%;
+    margin-left: 170px;
+    font-size: 50px;
+}
+
+.hero-text p {
+    width: 120%;
+    margin-left: 170px;
+    font-size: 20px;
+    color: white;
+}
+
+.name h2 {
+    width: 120%;
+    margin-left: 200px;
+    color: white;
+}
+
+/* Profile Picture */
+.hero-pic {
+    width: 200px;
+    position: relative;
+    left: -190px;
+}
+
+.profile-pic {
+    width: 400px;
+    height: 400px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 3px solid white;
+    transition: all 0.3s;
+}
+
+.profile-pic:hover {
+    transform: scale(1.05);
+}
+
+/* Contact Form */
+.contact-form-page {
+    max-width: 700px;
+    margin: 40px auto;
+    background: #ffffff;
+    padding: 20px;
+    border-radius: 10px;
+    color: black;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+}
+
+.contact-form {
+    display: flex;
+    flex-direction: column;
+}
+
+.contact-form input,
+.contact-form textarea {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 15px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 16px;
+    font-family: Arial, sans-serif;
+    box-sizing: border-box;
+}
+
+.contact-form input:focus,
+.contact-form textarea:focus {
+    border-color: #4285f4;
+    outline: none;
+}
+
+/* Buttons */
+.btn {
+    border: solid;
+    color: black;
+    text-decoration: none;
+    display: inline-block;
+    background-color: #ffffff;
+    padding: 12px 24px;
+    border-radius: 8px;
+    font-size: 18px;
+    font-weight: bold;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.2);
+    margin-top: 20px;
+    margin-left: 160px;
+}
+
+.btn:hover {
+    background-color: #005bb5;
+    transform: scale(1.05);
+    box-shadow: 0 6px 12px rgba(0,0,0,0.3);
+}
+
+/* Skill Bars */
+.skills-visual {
+    width: 60%;
+    margin-top: 40px;
+    margin-left: 20px;
+}
+
+.bar {
+    margin-bottom: 20px;
+}
+
+.bar p {
+    color: white;
+    font-size: 20px;
+    margin-bottom: 5px;
+}
+
+.progress {
+    width: 100%;
+    height: 20px;
+    background-color: #ccc;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+.fill {
+    height: 100%;
+    border-radius: 10px;
+    transition: width 1s ease-in-out;
+}
+
+.fill.html { width: 95%; background-color: #e44d26; }
+.fill.css { width: 90%; background-color: #2965f1; }
+.fill.js { width: 80%; background-color: #f7df1e; }
+.fill.python { width: 75%; background-color: #3572A5; }
+
+/* Skill Section Styling */
+.skill {
+    margin-top: 40px;
+    text-align: left;
+    color: white;
+}
+
+.skill h2 {
+    font-size: 35px;
+    color: rgb(18, 18, 255);
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.skill ul {
+    list-style-type: square;
+    padding-left: 60px;
+}
+
+.skill li {
+    font-size: 22px;
+    color: white;
+    margin-bottom: 10px;
+}
+
+/* Skill Bars */
+.skills-visual {
+    width: 70%;
+    margin: 40px auto;
+    background-color: rgba(255, 255, 255, 0.05);
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 0 8px rgba(255, 255, 255, 0.2);
+}
+
+.bar {
+    margin-bottom: 25px;
+}
+
+.bar p {
+    color: white;
+    font-size: 22px;
+    font-weight: bold;
+    margin-bottom: 8px;
+}
+
+.progress {
+    width: 100%;
+    height: 22px;
+    background-color: rgba(255, 255, 255, 0.2);
+    border-radius: 12px;
+    overflow: hidden;
+}
+
+.fill {
+    height: 100%;
+    border-radius: 12px;
+    transition: width 1s ease-in-out;
+}
+
+/* Bar colors */
+.fill.html { width: 95%; background-color: #ff6f61; }
+.fill.css { width: 90%; background-color: #4f9cff; }
+.fill.js { width: 80%; background-color: #ffde59; }
+.fill.python { width: 75%; background-color: #62c370; }

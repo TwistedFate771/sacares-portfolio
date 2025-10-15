@@ -1,0 +1,37 @@
+/* Page-specific styles for the color changer */
+
+.color-section {
+    text-align: center;
+    margin-top: 80px;
+}
+
+#colorBox {
+    width: 300px;
+    height: 300px;
+    background-color: lightblue;
+    margin: 30px auto;
+    border-radius: 15px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.4);
+    transition: background-color 0.5s;
+}
+
+.color-btn {
+    padding: 12px 25px;
+    background-color: #005bb5;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 18px;
+    cursor: pointer;
+    transition: all 0.3s;
+}
+
+.color-btn:hover {
+    background-color: #003f7f;
+    transform: scale(1.05);
+}
+
+h2 {
+    text-align: center;
+    color: white;
+}
