@@ -1,4 +1,3 @@
-/* Page-specific styles for the color changer */
 
 .color-section {
     text-align: center;
@@ -18,7 +17,7 @@
 .color-btn {
     padding: 12px 25px;
     background-color: #005bb5;
-    color: white;
+    color: white;           
     border: none;
     border-radius: 8px;
     font-size: 18px;
@@ -28,10 +27,12 @@
 
 .color-btn:hover {
     background-color: #003f7f;
+    color: #ffde59;           
     transform: scale(1.05);
 }
 
 h2 {
     text-align: center;
     color: white;
+    font-size: 50px;
 }
